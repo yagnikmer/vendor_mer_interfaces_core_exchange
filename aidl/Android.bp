@@ -1,0 +1,22 @@
+aidl_interface {
+    name: "vendor.mer.coreexchange",
+
+    vendor_available: true,
+
+    srcs: [
+        "aidl/vendor/mer/coreexchange/*.aidl",
+    ],
+
+    stability: "vintf",
+
+    backend: {
+        java: {
+            enabled: true,
+        },
+        ndk: {
+            enabled: true,
+        },
+    },
+
+    versions: ["1"],
+}
